@@ -23,3 +23,8 @@ The one change tested is chunk size. Retrieval is BM25 keyword search.
 
 ## Test machine
 Intel Core i7-1165G7, 16 GB RAM, integrated graphics
+
+## Document used
+AICTE Model Curriculum, B.Tech CSE (AI & Data Science):
+https://www.aicte.gov.in/sites/default/files/CS%20(AIDS).pdf
+Save it in this folder as document.pdf
