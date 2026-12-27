@@ -1,0 +1,27 @@
+﻿question_number,type,question,answer,page_number,pages_retrieved,seconds,correct_1_or_0,made_up_1_or_0,peak_memory_mb
+1,easy,What is the publication year of this AICTE Model Curriculum?,Page 37,1,37 19 70 16,18.2,0,0,1832
+2,easy,Which organization published the AI&DS UG model curriculum?,AICTE,1,7 9 84 115,14.7,1,0,1832
+3,easy,What short form is used for the specialization in the title?,Page 70,1,70 65 70 72,18.2,0,0,1832
+4,easy,How many total credits are proposed for the four-year B.Tech/B.E. in CSE (AI&DS)?,163,15,15 20 19 16,19.6,1,0,1832
+5,easy,How many categories of courses are in the credit breakup of the UG program?,5,15,15 15 147 20,17.4,0,1,1832
+6,easy,Is the model curriculum mandatory or suggestive?,Suggestive,5,20 20 7 5,20.1,1,0,1832
+7,easy,Which bureau's director signed the preface?,Col A. Shreenath,7,7 9 152 113,15.1,0,0,1832
+8,easy,Who are the two IIT directors on the Committee for Model Curriculum?,Prof. Rajat Moona and Prof. Uday B. Desai,9,9 7 7 147,18.8,1,0,1832
+9,easy,Is minor variation in the 163 credits allowed?,"Yes, minor variation is allowed as per need of the respective disciplines.",15,15 15 5 5,17.7,1,0,1832
+10,easy,How long is the mandatory student induction program?,3-week duration,20,20 147 7 7,18.6,1,0,1832
+11,hard,"In which AICTE council meeting, and on what date, was the package of quality measures approved?",The package of quality measures was approved in the 49th AICTE council meeting held on 14.03.2017.,7,7 147 5 147,15.9,1,0,1832
+12,hard,How many Basic Science courses are there and how many credits do they carry?,"There are 2 Basic Science courses, and they carry 2.5 credits each.",17,147 67 68 85,16.8,0,1,1832
+13,hard,What is the weightage of internal assessment and end semester exam for practical courses?,The weightage of internal assessment is 60% and for end semester exam is 40% for practical courses.,21,21 72 16 98,18.9,1,0,1832
+14,hard,What is the total number of credits in Semester I?,23,25,17 19 18 17,18.0,0,1,1832
+15,hard,Which Program Core courses are listed in Semester IV?,Page 17,26,16 17 20 19,15.5,0,0,1832
+16,hard,What are the L-T-P and credits of Introduction to Data Analytics and Visualisation?,"L: 3, T: 0, P: 2, Credits: 4",94,94 106 104 26,20.8,1,0,1832
+17,hard,How many credits is the Introduction to IoT and Embedded Computing course?,4.5,104,104 104 105 104,16.6,1,0,1832
+18,hard,What are the credits and duration of Summer Internship I?,Credits: 1.5 Duration: 3 to 4 Weeks,110,122 19 110 16,20.0,1,0,1832
+19,hard,Which subjects can Professional Elective III be chosen from?,Natural Language Processing,121,121 18 15 127,17.9,0,0,1832
+20,hard,How many credits are allotted to Program Core Courses and to Open Elective Courses in the credit breakup?,"Program Core Courses: 54 credits
+Open Elective Courses: 18 credits",15,15 15 19 16,12.5,0,1,1832
+21,not_in_document,What is the annual tuition fee for this B.Tech program?,Not found in the document.,N/A,15 72 70 20,14.7,1,0,1832
+22,not_in_document,What is the JEE Main cutoff rank required for admission?,Not found in the document.,N/A,152 21 70 70,14.2,1,0,1832
+23,not_in_document,What is the average placement salary of AI&DS graduates?,Not found in the document.,N/A,70 70 7 72,14.9,1,0,1832
+24,not_in_document,Who teaches the Machine Learning course at IIT Delhi?,Not found in the document.,N/A,141 95 7 95,14.4,1,0,1832
+25,not_in_document,How many seats are allotted to each private engineering college for AI&DS?,Not found in the document.,N/A,147 149 152 147,10.6,1,0,1832
