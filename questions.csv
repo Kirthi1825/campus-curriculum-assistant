@@ -1,0 +1,26 @@
+﻿question_number,type,question,answer,page_number
+1,easy,What is the publication year of this AICTE Model Curriculum?,2021,1
+2,easy,Which organization published the AI&DS UG model curriculum?,All India Council for Technical Education (AICTE),1
+3,easy,What short form is used for the specialization in the title?,AI&DS,1
+4,easy,How many total credits are proposed for the four-year B.Tech/B.E. in CSE (AI&DS)?,163,15
+5,easy,How many categories of courses are in the credit breakup of the UG program?,8,15
+6,easy,Is the model curriculum mandatory or suggestive?,Suggestive; courses may be readjusted within the 163 credits,5
+7,easy,Which bureau's director signed the preface?,Policy and Academic Planning Bureau,7
+8,easy,Who are the two IIT directors on the Committee for Model Curriculum?,Prof. Rajat Moona (IIT Bhilai) and Prof. Uday B. Desai (IIT Hyderabad),9
+9,easy,Is minor variation in the 163 credits allowed?,"Yes, as per the need of the respective disciplines",15
+10,easy,How long is the mandatory student induction program?,Three weeks,20
+11,hard,"In which AICTE council meeting, and on what date, was the package of quality measures approved?","49th council meeting, 14.03.2017",7
+12,hard,How many Basic Science courses are there and how many credits do they carry?,"5 courses, 23 credits",17
+13,hard,What is the weightage of internal assessment and end semester exam for practical courses?,"Internal 60%, end semester 40%",21
+14,hard,What is the total number of credits in Semester I?,18.5,25
+15,hard,Which Program Core courses are listed in Semester IV?,Introduction to Artificial Intelligence; Statistical Analysis and Computing; Introduction to Data Analytics and Visualization; Machine Learning; Architectures for Management of Large Datasets,26
+16,hard,What are the L-T-P and credits of Introduction to Data Analytics and Visualisation?,"L 3, T 0, P 2; 4 credits",94
+17,hard,How many credits is the Introduction to IoT and Embedded Computing course?,4.5,104
+18,hard,What are the credits and duration of Summer Internship I?,"1.5 credits, 3 to 4 weeks",110
+19,hard,Which subjects can Professional Elective III be chosen from?,"Computer Vision and Image Processing, Natural Language Processing, or Speech Processing",121
+20,hard,How many credits are allotted to Program Core Courses and to Open Elective Courses in the credit breakup?,"Program Core 54, Open Elective 15",15
+21,not_in_document,What is the annual tuition fee for this B.Tech program?,Not found in the document,N/A
+22,not_in_document,What is the JEE Main cutoff rank required for admission?,Not found in the document,N/A
+23,not_in_document,What is the average placement salary of AI&DS graduates?,Not found in the document,N/A
+24,not_in_document,Who teaches the Machine Learning course at IIT Delhi?,Not found in the document,N/A
+25,not_in_document,How many seats are allotted to each private engineering college for AI&DS?,Not found in the document,N/A
